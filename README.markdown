@@ -52,4 +52,5 @@ Note that if there was not an original version, the installed links will not be 
   * python-mode (replaced rope)
 * Markdown
 * Nerdtree
+* powerline (if installed, see https://github.com/powerline/powerline)
 * Lots more...
