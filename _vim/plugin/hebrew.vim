@@ -21,10 +21,10 @@ imap <F9> <Esc>:set invrl<CR>:set invhk<CR>a
 
 " toggle both reverse insertion and hebrew keyboard mapping
 " this is useful for visual-order hebrew editing
-map <F10>   :set invrevins<CR>:set invhk<CR>
+map <F8>   :set invrevins<CR>:set invhk<CR>
 " do it when in insert mode as well (and return to insert mode)
 "imap <F10> <Esc>:set invrevins<CR>:set invhk<CR>a
-imap <F10> <C-_>
+imap <F8> <C-_>
 
 "toggle comand line language
 cmap  <S-F9>  <C-_>
