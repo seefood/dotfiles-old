@@ -1,13 +1,13 @@
 ## Files
-.vim
+* .vim
     directory of file type configurations and plugins
-.vimrc
+* .vimrc
     my vim configuration
-.screenrc
+* .screenrc
     my screen configuration
-.weechat
+* .weechat
     my configuration for weechat, a great irc client
-.gimp
+* .gimp
     my tweaks/additions to gimp (fonts, brushes, etc)
 
 ## Instructions
@@ -49,4 +49,7 @@ Note that if there was not an original version, the installed links will not be 
 * python
   * pep8
   * pyflakes
-  * rope
+  * python-mode (replaced rope)
+* Markdown
+* Nerdtree
+* Lots more...
