@@ -1,0 +1,75 @@
+alias fixmtu="sudo ip link change eth0 mtu 1350; sudo ip link change wlan0 mtu 1350"
+alias android-connect="mtpfs -o allow_other /media/GalaxyS2"
+alias android-disconnect="fusermount -u /media/GalaxyS2"
+alias json='python -mjson.tool'
+
+alias logit='git log --pretty=format:"%h %ad | %s%d [%an]" --graph --color --date=short'
+alias gs='git status '
+alias ga='git add '
+alias gb='git branch '
+alias gc='git commit'
+alias gd='git diff'
+alias go='git checkout '
+alias gk='gitk --all&'
+alias gx='gitx --all'
+alias got='git '
+alias get='git '
+alias gut='git '
+
+alias 2sboom='git pull && git pull bc master && git push && git push bc'
+
+alias ll='ls -l'
+alias la='ls -A'
+
+alias vi='vim'
+alias tat='vi ~/bin/tatsuya && strfile ~/bin/tatsuya'
+alias oburn='cdrecord -v  -eject'
+alias burn='cdrecord -v  -eject'
+alias reburn='cdrecord -v  blank=fast -eject'
+
+alias uma='ssh ira@uma'
+alias bu-server='rsync -avP uma:/var/backup/current/* /warez/backups/uma/'
+alias bu-server='rsync -avvP uma::backup/current/ /warez/backups/uma/'
+
+alias mc='mv'
+alias cm='mboxcheck ~/Mail/Nospams ~/Mail/root ~/Mail/schwab ~/Mail/people/* ~/Mail/lists/* ~/Mail/people/* ~/Mail/roles/*'
+alias irc='BitchX -A -N -n SeeFood '
+#alias kbfast='/sbin/kbdrate -r 50 -d 250'
+alias killn='killall nautilus nautilus-adapter hyperbola nautilus-throbber gconfd-1 oafd nautilus-history-view nautilus-notes  nautilus-image-view nautilus-mozilla-content-view'
+alias mutt='xttitle mutt:$USER mutt:$USER; /usr/bin/mutt'
+
+# enable color support of ls and also add handy aliases
+if [ "$TERM" != "dumb" ] && [ -x /usr/bin/dircolors ]; then
+    eval "$(dircolors -b)"
+    alias ls='ls --color=auto -F'
+    #alias dir='ls --color=auto --format=vertical'
+    #alias vdir='ls --color=auto --format=long'
+
+    #alias grep='grep --color=auto'
+    alias fgrep='fgrep --color=auto'
+    alias egrep='egrep --color=auto'
+fi
+
+#alias respath='export PATH="/usr/local/bin:/usr/bin:/bin:/usr/bin/X11:/usr/games:~/bin/"'
+
+# You may uncomment the following lines if you want `ls' to be colorized:
+alias ll='ls $LS_OPTIONS -l'
+alias l='ls $LS_OPTIONS -lA'
+#
+# Some more alias to avoid making mistakes:
+# alias rm='rm -i'
+# alias cp='cp -i'
+# alias mv='mv -i'
+alias upt='sudo apt -u dist-upgrade'
+alias uupt='sudo apt update && upt'
+alias uptc='uupt ; sudo apt-get --purge autoremove  `deborphan` `deborphan  --guess-dev` `deborphan --guess-debug`'
+alias bot='su - moobot -c moobot/moobot.py'
+alias scan='nmap -sS -P0 -R -v -F -O -f'
+alias beep="echo -e '\a'  ; sleep 1 ; echo -e '\a'  ; sleep 1 ;echo -e '\a' "
+
+alias vpn="LANGUAGE=C LC_ALL=C sudo ~/forticlientsslvpn/forticlientsslvpn &"
+alias vpnc="snx -s 62.90.60.130 -u iabramov"
+alias socks5="ssh scso.com -q -f -n -D 9050 sleep 900"
+alias fuck='eval $(thefuck $(fc -ln -1))'
+alias FUCK='fuck'
+alias syncsetup="syncnode 10.42.1.10"
