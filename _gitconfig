@@ -29,7 +29,8 @@
     ci = commit
     st = status
     br = branch
-    hist = log --pretty=format:\"%h %ad | %s%d [%an]\" --graph --date=short --color
+    #hist = log --pretty=format:\"%h %ad | %s%d [%an]\" --graph --date=short --color
+    hist = log --graph --pretty=format:'%C(bold)%h%Creset%C(yellow)%d%Creset %s %C(yellow)%an %C(cyan)%cr%Creset' --abbrev-commit --date=relative
     aliases = config --get-regexp alias
     new = !sh -c 'git log $1@{1}..$1@{0} "$@"'
     df = diff

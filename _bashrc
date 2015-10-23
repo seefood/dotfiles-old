@@ -156,7 +156,7 @@ parse_svn_repository_root() {
   svn info 2>/dev/null | sed -ne 's#^Repository Root: ##p'
 }
 
-set -o vi
+#set -o vi
 export EDITOR="vim"
 export GIT_EDITOR="vim"
 
